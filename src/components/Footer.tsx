@@ -23,8 +23,8 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
-              Need a Reed? Call Reed Detail Co. Professional garage and
-              commercial cleaning services that deliver real results.
+              Need a Reed? Call Reed Detail Co. Professional garage detail
+              cleaning that delivers results you have to see to believe.
             </p>
             {/* Social placeholders */}
             <div className="flex gap-3">

@@ -10,15 +10,15 @@ const testimonials = [
   },
   {
     name: "Maria S.",
-    location: "Small Business Owner",
+    location: "Homeowner",
     rating: 5,
-    text: "We use Reed Detail Co for our shop bays on a monthly basis. They show up on time, get the work done right, and our customers always notice how clean the place looks.",
+    text: "I was embarrassed by how bad my garage had gotten. Reed Detail Co came in and I genuinely didn't recognize the floor — it looked brand new. Worth every penny.",
   },
   {
     name: "Tyler R.",
-    location: "Property Manager",
+    location: "Homeowner",
     rating: 5,
-    text: "Had three garages to turn around before new tenants moved in. Reed Detail Co handled all three in a single day. The floors alone looked brand new. Highly recommend.",
+    text: "Had two garages cleaned before listing my house. Reed Detail Co handled both in a single day and buyers kept commenting on how clean the place looked. Highly recommend.",
   },
 ];
 

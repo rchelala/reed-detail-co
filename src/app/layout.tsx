@@ -8,14 +8,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Reed Detail Co | Professional Garage & Commercial Cleaning",
+  title: "Reed Detail Co | Professional Garage Detail Cleaning",
   description:
-    "Need a Reed? Call Reed Detail Co. Professional garage and commercial cleaning services. We make your space shine.",
+    "Need a Reed? Call Reed Detail Co. Professional garage detail cleaning — deep cleans, floor scrubbing, pressure washing, and more.",
   keywords:
-    "garage cleaning, commercial cleaning, detail cleaning, Reed Detail Co, professional cleaning service",
+    "garage cleaning, garage detail cleaning, garage floor scrubbing, garage pressure washing, Reed Detail Co",
   openGraph: {
-    title: "Reed Detail Co | Professional Garage & Commercial Cleaning",
-    description: "Need a Reed? Call Reed Detail Co. Professional garage and commercial cleaning services.",
+    title: "Reed Detail Co | Professional Garage Detail Cleaning",
+    description: "Need a Reed? Call Reed Detail Co. Professional garage detail cleaning that delivers results you have to see to believe.",
     type: "website",
   },
 };

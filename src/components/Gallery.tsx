@@ -2,9 +2,9 @@ import { ImageIcon } from "lucide-react";
 
 // Placeholder slots — replace with real before/after image pairs
 const placeholderPairs = [
-  { id: 1, label: "Residential Garage" },
-  { id: 2, label: "Commercial Bay" },
-  { id: 3, label: "Concrete Floor" },
+  { id: 1, label: "Garage Deep Clean" },
+  { id: 2, label: "Concrete Floor Scrub & Seal" },
+  { id: 3, label: "Move-Out Clean" },
 ];
 
 function ImagePlaceholder({ label, type }: { label: string; type: "Before" | "After" }) {

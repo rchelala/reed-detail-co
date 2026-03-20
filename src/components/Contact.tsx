@@ -156,13 +156,14 @@ export default function Contact() {
                   className="w-full bg-brand-dark border border-brand-dark-3 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-orange transition-colors text-sm"
                 >
                   <option value="">Select a service...</option>
-                  <option>Garage Deep Clean</option>
-                  <option>Commercial Space Cleaning</option>
-                  <option>Workshop & Bay Detailing</option>
+                  <option>Full Garage Deep Clean</option>
+                  <option>Floor Scrubbing & Degreasing</option>
                   <option>Pressure Washing</option>
-                  <option>Floor Treatment & Sealing</option>
+                  <option>Floor Sealing & Coating</option>
+                  <option>Debris & Cobweb Removal</option>
                   <option>Move-In / Move-Out Clean</option>
-                  <option>Other / Not Sure</option>
+                  <option>Multiple Services / Bundle</option>
+                  <option>Not Sure — Send Me a Quote</option>
                 </select>
               </div>
 
@@ -172,7 +173,7 @@ export default function Contact() {
                 </label>
                 <textarea
                   rows={4}
-                  placeholder="Describe your space, approximate size, and any specific concerns..."
+                  placeholder="Describe your garage — approximate size, main issues (oil stains, clutter, etc.), and anything else we should know..."
                   className="w-full bg-brand-dark border border-brand-dark-3 rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-brand-orange transition-colors text-sm resize-none"
                 />
               </div>

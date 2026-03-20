@@ -1,9 +1,9 @@
 import { ArrowRight, CheckCircle } from "lucide-react";
 
 const highlights = [
-  "Residential Garages",
-  "Commercial Spaces",
-  "Fleet Bays & Workshops",
+  "Deep Cleaning",
+  "Floor Scrubbing & Sealing",
+  "Move-In / Move-Out Ready",
 ];
 
 export default function Hero() {
@@ -25,7 +25,7 @@ export default function Hero() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-brand-orange/10 border border-brand-orange/30 text-brand-orange rounded-full px-4 py-1.5 text-sm font-semibold mb-6">
             <span className="w-2 h-2 rounded-full bg-brand-orange animate-pulse" />
-            Professional Garage &amp; Commercial Cleaning
+            Professional Garage Detail Cleaning
           </div>
 
           {/* Headline */}
@@ -37,8 +37,8 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg sm:text-xl text-slate-300 mb-8 max-w-xl leading-relaxed">
-            We transform grimy garages and commercial spaces into spotless,
-            showroom-quality environments. Thorough, reliable, and built on
+            We transform grimy, cluttered garages into spotless,
+            showroom-quality spaces. Thorough, reliable, and built on
             results.
           </p>
 

@@ -1,48 +1,48 @@
 import {
   Sparkles,
-  Building2,
-  Wrench,
+  Layers,
   Droplets,
   ShieldCheck,
+  Trash2,
   Star,
 } from "lucide-react";
 
 const services = [
   {
     icon: Sparkles,
-    title: "Garage Deep Clean",
+    title: "Full Garage Deep Clean",
     description:
-      "Full top-to-bottom garage detailing including floor scrubbing, wall washing, cobweb removal, and debris disposal. Leave nothing behind.",
+      "Top-to-bottom garage detailing — walls, ceilings, shelving, and every corner. We leave nothing behind.",
   },
   {
-    icon: Building2,
-    title: "Commercial Space Cleaning",
+    icon: Layers,
+    title: "Floor Scrubbing & Degreasing",
     description:
-      "Professional-grade cleaning for commercial properties, warehouses, and retail spaces. Flexible scheduling to minimize disruption.",
-  },
-  {
-    icon: Wrench,
-    title: "Workshop & Bay Detailing",
-    description:
-      "Specialized cleaning for mechanic bays, fleet garages, and industrial workshops. Oil stains, grease, and grime are no match.",
+      "Stubborn oil stains, grease buildup, and years of grime removed with professional-grade scrubbing and degreasing solutions.",
   },
   {
     icon: Droplets,
     title: "Pressure Washing",
     description:
-      "High-pressure cleaning for driveways, concrete floors, exterior walls, and more. Blast away years of buildup in hours.",
+      "High-pressure cleaning for garage floors, walls, and driveways. Blast away years of buildup in a fraction of the time.",
   },
   {
     icon: ShieldCheck,
-    title: "Floor Treatment & Sealing",
+    title: "Floor Sealing & Coating",
     description:
-      "Protect your concrete with professional-grade sealants and coatings that resist staining and extend the life of your floor.",
+      "Protect your concrete floor with a professional sealant that resists future staining and extends the life of your slab.",
+  },
+  {
+    icon: Trash2,
+    title: "Debris & Cobweb Removal",
+    description:
+      "We clear out cobwebs, dust, and debris from every surface — rafters, corners, shelving, and beyond.",
   },
   {
     icon: Star,
     title: "Move-In / Move-Out Clean",
     description:
-      "Preparing a property for sale or a new tenant? We get garages and utility spaces spotless and ready for first impressions.",
+      "Selling, buying, or renting? We get garages spotless and move-in ready so the space makes a strong first impression.",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function Services() {
             Cleaning Services Built for Results
           </h2>
           <p className="text-slate-400 max-w-2xl mx-auto text-lg">
-            From residential garages to commercial facilities, Reed Detail Co
+            Every service is focused on one thing: your garage. Reed Detail Co
             delivers a level of clean you have to see to believe.
           </p>
         </div>
