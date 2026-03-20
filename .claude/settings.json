@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\rober\\.claude\\projects\\c--Users-rober-OneDrive-Documents-Reed-Detail-Co\\memory"
+    ]
+  }
+}
